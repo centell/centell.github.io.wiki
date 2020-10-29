@@ -1,1 +1,1 @@
-[posts](/posts)
+[posts](/centell/centell.github.io/wiki/posts)
