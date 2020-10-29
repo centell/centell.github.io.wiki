@@ -1,0 +1,1 @@
+[post](/centell/centell.github.io/wiki/posts/1)
